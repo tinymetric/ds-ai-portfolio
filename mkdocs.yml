@@ -1,0 +1,37 @@
+site_name: Dagmara Marcinkowski
+
+theme:
+  name: material
+  language: en
+  palette:
+    scheme: default
+    primary: white
+    accent: indigo
+  font:
+    text: Manrope
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.instant
+
+nav:
+  - Home: index.md
+  - Projects:
+      - Half Marathon Predictor: projects/half-marathon.md
+      - Find Friends: projects/find-friends.md
+      - Survey Analytics: projects/survey-analytics.md
+      - Feature Importance Analyzer: projects/feature-importance.md
+  - About: about.md
+
+plugins: []
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  generator: false
